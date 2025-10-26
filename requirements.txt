@@ -1,0 +1,24 @@
+# AI Research Workbench - Core Dependencies
+fastapi
+uvicorn
+openai
+pydantic
+python-dotenv
+fastapi-clerk-auth
+python-multipart
+httpx
+structlog
+
+# PDF processing (for PaperMind)
+pypdf2
+pdfplumber
+
+# Database (for production)
+sqlalchemy
+alembic
+
+# Development and testing
+pytest
+pytest-asyncio
+ruff
+mypy
